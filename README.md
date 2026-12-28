@@ -3,17 +3,17 @@
 <!-- ======================================================================= -->
 <p align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:090d16,45:0f172a,75:1e1b4b,100:083344&height=230&section=header&text=KRISHNA%20SHUKLA&fontSize=58&fontColor=22d3ee&animation=fadeIn&fontAlignY=38&desc=Computer%20Science%20Engineer%20%7C%20Java%20Developer%20%7C%20AI%20%26%20Data%20Science%20Enthusiast&descAlignY=62&descSize=16"
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:090d16,45:0f172a,75:1e1b4b,100:083344&height=230&section=header&text=KRISHNA%20SHUKLA&fontSize=58&fontColor=22d3ee&animation=fadeIn&fontAlignY=38&desc=B.Tech%20CSE%20Student%20%7C%20Java%20Developer%20%7C%20AI%20%26%20Data%20Science%20Enthusiast&descAlignY=62&descSize=16"
     width="100%"
-    alt="KRISHNA SHUKLA — Computer Science Engineer, Java Developer, AI and Data Science Enthusiast"
+    alt="Krishna Shukla — B.Tech CSE Student, Java Developer, AI and Data Science Enthusiast"
   />
 </p>
 
 <p align="center">
   <a href="https://github.com/KrishnaShukla18">
     <img
-      src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3200&pause=1100&color=22D3EE&center=true&vCenter=true&width=640&lines=Building+Intelligent+Solutions;Java+Developer;Exploring+AI+%26+Data+Science;Problem+Solver"
-      alt="Typing animation: Building Intelligent Solutions, Java Developer, Exploring AI and Data Science, Problem Solver"
+      src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3500&pause=1200&color=22D3EE&center=true&vCenter=true&width=720&lines=B.Tech+CSE+Student;Java+Developer;AI+%26+Data+Science+Enthusiast;Problem+Solver;Future+Software+Engineer"
+      alt="Typing animation: B.Tech CSE Student, Java Developer, AI and Data Science Enthusiast, Problem Solver, Future Software Engineer"
     />
   </a>
 </p>
@@ -24,13 +24,13 @@
 
 <p align="center">
   <a href="https://github.com/KrishnaShukla18">
-    <img src="https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=38bdf8" alt="Krishna Shukla GitHub Profile" />
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Krishna Shukla GitHub Profile" />
   </a>
   <a href="https://www.linkedin.com/in/krishna-shukla-13a73a383/">
-    <img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=00d4ff" alt="Krishna Shukla LinkedIn Profile" />
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Krishna Shukla LinkedIn Profile" />
   </a>
   <a href="https://leetcode.com/u/Krishna-1807/">
-    <img src="https://img.shields.io/badge/LeetCode-0d1117?style=for-the-badge&logo=leetcode&logoColor=a855f7" alt="Krishna Shukla LeetCode Profile" />
+    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=000000" alt="Krishna Shukla LeetCode Profile" />
   </a>
 </p>
 
@@ -43,15 +43,21 @@
 <!-- ======================================================================= -->
 <h2 align="center">⚡ About Me</h2>
 
-```text
-╭─ krishna@developer-dashboard ~
-│
-├─ 🎓 Degree      : B.Tech in Computer Science & Engineering (CSE)
-├─ ☕ Core Stack  : Java Programming & Object-Oriented Design
-├─ 🧠 DSA         : Data Structures & Algorithms
-├─ 🤖 Exploring   : Artificial Intelligence & Data Science
-└─ 🛠️ Goal        : Building practical, real-world software
-```
+<table align="center">
+  <tr>
+    <td>
+<pre>
+🟢 krishna@dev-dashboard:~$ whoami
+─────────────────────────────────────────────────────────────────
+▸ Degree     : B.Tech in Computer Science &amp; Engineering
+▸ Core Stack : Java Programming &amp; Object-Oriented Design
+▸ DSA        : Data Structures &amp; Algorithms
+▸ Exploring  : Artificial Intelligence &amp; Data Science
+▸ Goal       : Building practical, real-world software
+</pre>
+    </td>
+  </tr>
+</table>
 
 <p align="center">
   B.Tech CSE student focused on <strong>Java</strong> and <strong>Data Structures &amp; Algorithms</strong>, exploring <strong>AI &amp; Data Science</strong> while building real-world software projects.
@@ -68,27 +74,27 @@
 
 <h4 align="center">💻 Programming Languages</h4>
 <p align="center">
-  <img src="https://img.shields.io/badge/Java-0d1117?style=for-the-badge&logo=openjdk&logoColor=38bdf8" alt="Java programming language badge" />
-  <img src="https://img.shields.io/badge/Python-0d1117?style=for-the-badge&logo=python&logoColor=a855f7" alt="Python programming language badge" />
-  <img src="https://img.shields.io/badge/C-0d1117?style=for-the-badge&logo=c&logoColor=38bdf8" alt="C programming language badge" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java programming language badge" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python programming language badge" />
+  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C programming language badge" />
 </p>
 
 <h4 align="center">🌐 Web Development</h4>
 <p align="center">
-  <img src="https://img.shields.io/badge/HTML5-0d1117?style=for-the-badge&logo=html5&logoColor=38bdf8" alt="HTML5 badge" />
-  <img src="https://img.shields.io/badge/CSS3-0d1117?style=for-the-badge&logo=css3&logoColor=a855f7" alt="CSS3 badge" />
-  <img src="https://img.shields.io/badge/JavaScript-0d1117?style=for-the-badge&logo=javascript&logoColor=38bdf8" alt="JavaScript badge" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5 badge" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3 badge" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=000000" alt="JavaScript badge" />
 </p>
 
 <h4 align="center">🗄️ Database</h4>
 <p align="center">
-  <img src="https://img.shields.io/badge/MySQL-0d1117?style=for-the-badge&logo=mysql&logoColor=38bdf8" alt="MySQL database badge" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL database badge" />
 </p>
 
 <h4 align="center">🧰 Developer Tools</h4>
 <p align="center">
-  <img src="https://img.shields.io/badge/Git-0d1117?style=for-the-badge&logo=git&logoColor=a855f7" alt="Git version control badge" />
-  <img src="https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=38bdf8" alt="GitHub platform badge" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git version control badge" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub platform badge" />
 </p>
 
 <p align="center">
@@ -102,12 +108,12 @@
 
 <p align="center">
   <img
-    src="https://github-readme-stats.vercel.app/api?username=KrishnaShukla18&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&icon_color=a855f7&text_color=e2e8f0"
+    src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=KrishnaShukla18&theme=tokyonight"
     alt="GitHub statistics card for KrishnaShukla18"
     height="165"
   />
   <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=KrishnaShukla18&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&text_color=e2e8f0"
+    src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=KrishnaShukla18&theme=tokyonight"
     alt="Top programming languages card for KrishnaShukla18"
     height="165"
   />
@@ -141,15 +147,15 @@
 <p align="center">
   <a href="https://leetcode.com/u/Krishna-1807/">
     <img
-      src="https://leetcard.jacoblin.cool/Krishna-1807?theme=dark&font=Fira%20Code&ext=contest"
-      alt="LeetCode profile card for Krishna-1807 showing problems solved, difficulty breakdown, and contest rating"
+      src="https://leetcard.jacoblin.cool/Krishna-1807?theme=dark&font=Fira%20Code"
+      alt="LeetCode profile card for Krishna-1807 showing problems solved and difficulty breakdown"
     />
   </a>
 </p>
 
 <p align="center">
   <a href="https://leetcode.com/u/Krishna-1807/">
-    <img src="https://img.shields.io/badge/View%20LeetCode%20Profile-0d1117?style=for-the-badge&logo=leetcode&logoColor=a855f7" alt="View Krishna-1807 LeetCode Profile" />
+    <img src="https://img.shields.io/badge/View%20LeetCode%20Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=000000" alt="View Krishna-1807 LeetCode Profile" />
   </a>
 </p>
 
@@ -164,8 +170,8 @@
 
 | Project | Description | Tech Stack | Status / Links |
 | :--- | :--- | :--- | :--- |
-| **JARVIS-AI** | Personal AI Voice Assistant. | ![HTML5](https://img.shields.io/badge/HTML5-0d1117?style=flat-square&logo=html5&logoColor=38bdf8) ![CSS3](https://img.shields.io/badge/CSS3-0d1117?style=flat-square&logo=css3&logoColor=a855f7) ![JavaScript](https://img.shields.io/badge/JavaScript-0d1117?style=flat-square&logo=javascript&logoColor=38bdf8) ![Python](https://img.shields.io/badge/Python-0d1117?style=flat-square&logo=python&logoColor=a855f7) ![FastAPI](https://img.shields.io/badge/FastAPI-0d1117?style=flat-square&logo=fastapi&logoColor=38bdf8) | [![GitHub Repo](https://img.shields.io/badge/GitHub%20Repo-0d1117?style=for-the-badge&logo=github&logoColor=a855f7)](https://github.com/KrishnaShukla18/JARVIS-AI) [![Live Demo](https://img.shields.io/badge/Live%20Demo-0d1117?style=for-the-badge&logo=vercel&logoColor=38bdf8)](https://jarvis-ai-five-lime.vercel.app/) |
-| **SilentSOS-AI** | Project currently in development. | — | ![In Progress](https://img.shields.io/badge/Status-In%20Progress-0d1117?style=for-the-badge&logoColor=38bdf8) |
+| **JARVIS AI Assistant** | Personal AI Voice Assistant. | ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=000000) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) | [![GitHub Repo](https://img.shields.io/badge/GitHub%20Repo-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/KrishnaShukla18/JARVIS-AI) [![Live Demo](https://img.shields.io/badge/Live%20Demo-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://jarvis-ai-five-lime.vercel.app/) |
+| **SilentSOS AI** | Project currently in development. | — | ![In Progress](https://img.shields.io/badge/Status-In%20Progress-7C3AED?style=for-the-badge) |
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,25:38bdf8,50:a855f7,75:38bdf8,100:0d1117&height=3" width="100%" alt="Neon blue and purple section divider" />
@@ -194,14 +200,14 @@
 <h2 align="center">📚 Currently Learning</h2>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Advanced%20Java-0d1117?style=for-the-badge&logo=openjdk&logoColor=38bdf8" alt="Currently learning Advanced Java" />
-  <img src="https://img.shields.io/badge/Data%20Structures%20%26%20Algorithms-0d1117?style=for-the-badge&logo=leetcode&logoColor=a855f7" alt="Currently learning Data Structures and Algorithms" />
-  <img src="https://img.shields.io/badge/Web%20Development-0d1117?style=for-the-badge&logo=html5&logoColor=38bdf8" alt="Currently learning Web Development" />
+  <img src="https://img.shields.io/badge/Advanced%20Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Currently learning Advanced Java" />
+  <img src="https://img.shields.io/badge/Data%20Structures%20%26%20Algorithms-FFA116?style=for-the-badge&logo=leetcode&logoColor=000000" alt="Currently learning Data Structures and Algorithms" />
+  <img src="https://img.shields.io/badge/Web%20Development-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="Currently learning Web Development" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Artificial%20Intelligence-0d1117?style=for-the-badge&logo=openai&logoColor=a855f7" alt="Currently learning Artificial Intelligence" />
-  <img src="https://img.shields.io/badge/Data%20Science-0d1117?style=for-the-badge&logo=python&logoColor=38bdf8" alt="Currently learning Data Science" />
+  <img src="https://img.shields.io/badge/Artificial%20Intelligence-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="Currently learning Artificial Intelligence" />
+  <img src="https://img.shields.io/badge/Data%20Science-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Currently learning Data Science" />
 </p>
 
 <p align="center">
@@ -271,13 +277,13 @@
 
 <p align="center">
   <a href="https://github.com/KrishnaShukla18">
-    <img src="https://img.shields.io/badge/GitHub-KrishnaShukla18-0d1117?style=for-the-badge&logo=github&logoColor=38bdf8" alt="Connect with Krishna Shukla on GitHub" />
+    <img src="https://img.shields.io/badge/GitHub-KrishnaShukla18-181717?style=for-the-badge&logo=github&logoColor=white" alt="Connect with Krishna Shukla on GitHub" />
   </a>
   <a href="https://www.linkedin.com/in/krishna-shukla-13a73a383/">
-    <img src="https://img.shields.io/badge/LinkedIn-Krishna%20Shukla-0d1117?style=for-the-badge&logo=linkedin&logoColor=00d4ff" alt="Connect with Krishna Shukla on LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-Krishna%20Shukla-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect with Krishna Shukla on LinkedIn" />
   </a>
   <a href="https://leetcode.com/u/Krishna-1807/">
-    <img src="https://img.shields.io/badge/LeetCode-Krishna--1807-0d1117?style=for-the-badge&logo=leetcode&logoColor=a855f7" alt="Connect with Krishna Shukla on LeetCode" />
+    <img src="https://img.shields.io/badge/LeetCode-Krishna--1807-FFA116?style=for-the-badge&logo=leetcode&logoColor=000000" alt="Connect with Krishna Shukla on LeetCode" />
   </a>
 </p>
 
