@@ -3,7 +3,7 @@
 <!-- ======================================================================= -->
 <p align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:090d16,45:0f172a,75:1e1b4b,100:083344&height=230&section=header&text=KRISHNA%20SHUKLA&fontSize=58&fontColor=22d3ee&animation=fadeIn&fontAlignY=38&desc=B.Tech%20CSE%20Student%20%7C%20Java%20Developer%20%7C%20AI%20%26%20Data%20Science%20Enthusiast&descAlignY=62&descSize=16"
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0e1a,50:1e1b4b,100:083344&height=220&section=header&text=Krishna%20Shukla&fontSize=54&fontColor=22d3ee&animation=fadeIn&fontAlignY=38&desc=B.Tech%20CSE%20Student%20%7C%20Java%20Developer%20%7C%20AI%20%26%20Data%20Science%20Enthusiast&descAlignY=62&descSize=16"
     width="100%"
     alt="Krishna Shukla — B.Tech CSE Student, Java Developer, AI and Data Science Enthusiast"
   />
@@ -43,24 +43,12 @@
 <!-- ======================================================================= -->
 <h2 align="center">⚡ About Me</h2>
 
-<table align="center">
-  <tr>
-    <td>
-<pre>
-🟢 krishna@dev-dashboard:~$ whoami
-─────────────────────────────────────────────────────────────────
-▸ Degree     : B.Tech in Computer Science &amp; Engineering
-▸ Core Stack : Java Programming &amp; Object-Oriented Design
-▸ DSA        : Data Structures &amp; Algorithms
-▸ Exploring  : Artificial Intelligence &amp; Data Science
-▸ Goal       : Building practical, real-world software
-</pre>
-    </td>
-  </tr>
-</table>
-
 <p align="center">
-  B.Tech CSE student focused on <strong>Java</strong> and <strong>Data Structures &amp; Algorithms</strong>, exploring <strong>AI &amp; Data Science</strong> while building real-world software projects.
+  <img
+    src="./assets/about-me.svg"
+    width="100%"
+    alt="About Krishna Shukla — Developer Profile Card with Dark Workspace Background"
+  />
 </p>
 
 <p align="center">
@@ -182,13 +170,18 @@
 <!-- ======================================================================= -->
 <h2 align="center">🧭 Developer Journey</h2>
 
-```text
-  [2025] ──▶ Started my programming journey
-     │
-  [2026] ──▶ Focused on Java, DSA, Web Development & AI / Data Science
-     │
-  [2027] ──▶ Goal: Build advanced projects & prepare for SWE opportunities
-```
+<p align="center">
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&duration=3500&pause=1000&color=A855F7&center=true&vCenter=true&width=680&lines=2025%3A+Foundations+in+Programming+%26+Logic;2026%3A+Java%2C+DSA+(300%2B+Problems)%2C+Web+Dev+%26+AI;2027%3A+Production+Projects+%26+SWE+Readiness"
+    alt="Developer Journey animated timeline: 2025 Foundations, 2026 Java and DSA, 2027 Production and SWE Readiness"
+  />
+</p>
+
+| Year | Phase | Milestones &amp; Focus |
+| :--- | :--- | :--- |
+| **2025** | 🌱 **Foundations** | Started my programming journey, built core logic in **C** and **Python**, and established consistent problem-solving habits. |
+| **2026** | ⚡ **Core Engineering** | Strengthened **Java**, **Object-Oriented Programming**, and **Data Structures &amp; Algorithms** (300+ problems solved), while exploring **Web Development** and **AI / Data Science**. |
+| **2027** | 🚀 **Production &amp; Growth** | Building production-ready full-stack and AI-powered projects, contributing to open source, and preparing for **Software Engineering** internship opportunities. |
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,25:38bdf8,50:a855f7,75:38bdf8,100:0d1117&height=3" width="100%" alt="Neon blue and purple section divider" />
@@ -261,9 +254,13 @@
 
 <p align="center">
   <img
-    src="https://github-profile-trophy.vercel.app/?username=KrishnaShukla18&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6&margin-w=12&margin-h=12"
-    alt="GitHub trophies and achievements for KrishnaShukla18"
+    src="https://img.shields.io/badge/%F0%9F%8F%86%20300%2B%20DSA%20Problems%20Solved-0d1117?style=for-the-badge&logo=leetcode&logoColor=FFA116"
+    alt="300+ DSA Problems Solved Achievement"
   />
+</p>
+
+<p align="center">
+  Solved more than <strong>300 Data Structures and Algorithms</strong> problems to strengthen problem-solving skills, algorithmic thinking, and coding fundamentals.
 </p>
 
 <p align="center">
